@@ -1,0 +1,88 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<c2eventsheet>
+    <!--All the 'name' attributes are ignored by Construct 2 - they are there for readability only.-->
+    <name>Event sheet 1</name>
+    <events>
+        <event-block sid="979501536107932">
+            <conditions>
+                <condition id="-1" name="Every tick" sid="450500198325806" type="System" />
+            </conditions>
+            <actions>
+                <action behavior="Physics" id="0" name="Apply force" sid="623532186668149" type="segitiga">
+                    <param id="0" name="Force X">0</param>
+                    <param id="1" name="Force Y">-41</param>
+                    <param id="2" name="Image point">0</param>
+                </action>
+                <action id="-4" name="Set position to another object" sid="368930399760563" type="partikel">
+                    <param id="0" name="Object">lingkaran</param>
+                    <param id="1" name="Image point (optional)">0</param>
+                </action>
+            </actions>
+        </event-block>
+        <event-block sid="450749964327794">
+            <conditions>
+                <condition id="6" name="On object clicked" sid="642076130955168" type="Mouse">
+                    <param id="0" name="Mouse button">0</param>
+                    <param id="1" name="Click type">0</param>
+                    <param id="2" name="Object clicked">kotak</param>
+                </condition>
+            </conditions>
+            <actions>
+                <action behavior="Physics" id="5" name="Apply impulse at angle" sid="753533699126504" type="kotak">
+                    <param id="0" name="Impulse">10</param>
+                    <param id="1" name="Angle">270</param>
+                    <param id="2" name="Image point">0</param>
+                </action>
+            </actions>
+        </event-block>
+        <event-block sid="249499324878203">
+            <conditions>
+                <condition id="2" name="Key is down" sid="730848716026370" type="Keyboard">
+                    <param id="0" name="Key">39</param>
+                </condition>
+            </conditions>
+            <actions>
+                <action behavior="Physics" id="6" name="Apply torque" sid="103123154948311" type="lingkaran">
+                    <param id="0" name="Torque">200</param>
+                </action>
+            </actions>
+        </event-block>
+        <event-block sid="177348774602308">
+            <conditions>
+                <condition id="2" name="Key is down" sid="267990216271129" type="Keyboard">
+                    <param id="0" name="Key">37</param>
+                </condition>
+            </conditions>
+            <actions>
+                <action behavior="Physics" id="6" name="Apply torque" sid="632787029564188" type="lingkaran">
+                    <param id="0" name="Torque">-200</param>
+                </action>
+            </actions>
+        </event-block>
+        <event-block sid="127194489354659">
+            <conditions>
+                <condition id="2" name="Key is down" sid="141070847618744" type="Keyboard">
+                    <param id="0" name="Key">38</param>
+                </condition>
+            </conditions>
+            <actions>
+                <action behavior="Physics" id="3" name="Apply impulse" sid="133006755861592" type="lingkaran">
+                    <param id="0" name="Impulse X">1</param>
+                    <param id="1" name="Impulse Y">270</param>
+                    <param id="2" name="Image point">0</param>
+                </action>
+            </actions>
+        </event-block>
+        <event-block sid="103994017037356">
+            <conditions>
+                <condition id="-2" name="On start of layout" sid="145258345801627" type="System" />
+            </conditions>
+            <actions>
+                <action behavior="Physics" id="11" name="Create revolute joint" sid="563109028430042" type="segitiga">
+                    <param id="0" name="This image point">0</param>
+                    <param id="1" name="Object">kotak</param>
+                </action>
+            </actions>
+        </event-block>
+    </events>
+</c2eventsheet>
